@@ -34,7 +34,7 @@ Most AI projects start with a model and go looking for a problem. We start the o
 
 ### Who we are
 
-Big Freight Life was founded by **Ray Butler**, and it's builder-led: the person you meet is the person who designs and builds your system. Ray brings 30 years of designing how work moves, across web, telecom and enterprise systems. Ray's AI work began in 2022, and Big Freight Life has been shipping its own products since.
+Big Freight Life was founded by **Ray Butler**, and it's builder-led: the person you meet is the person who designs and builds your system. Ray has spent 30 years designing how work moves. That work spans web, telecom and enterprise systems. Ray's AI work began in 2022, and Big Freight Life has been shipping its own products since.
 
 ### What we're building
 
