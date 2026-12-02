@@ -1,10 +1,10 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.png">
-  <img alt="Big Freight Life. Get your hours back. We redesign how work moves, with AI where it earns its place." src="./assets/banner-light.png" width="100%">
+  <img alt="Big Freight Life. Work, redesigned. AI transformation, designed around people." src="./assets/banner-light.png" width="100%">
 </picture>
 
-## AI transformation, designed around people
+## An AI transformation studio
 
 Big Freight Life is an AI transformation studio based in Dallas, Texas. We help small businesses and growing teams redesign how their work moves, then build the systems that carry it, with AI where it earns its place and people where judgment belongs.
 
@@ -34,7 +34,7 @@ Most AI projects start with a model and go looking for a problem. We start the o
 
 ### Who we are
 
-Big Freight Life is founder-led and builder-led: the person you meet is the person who designs and builds your system. That work draws on 30 years of designing how work moves, from early web design to telecommunications systems to enterprise experience design across financial services, healthcare and retail. AI work began in 2022, and we've been shipping our own products since.
+Big Freight Life was founded by **Ray Butler**, and it's builder-led: the person you meet is the person who designs and builds your system. Ray brings 30 years of designing how work moves, from early web design in the mid-90s to telecommunications systems to enterprise experience design across financial services, healthcare and retail. Ray's AI work began in 2022, and Big Freight Life has been shipping its own products since.
 
 ### What we're building
 
