@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.png">
-  <img alt="Big Freight Life. Work, redesigned. AI transformation, designed around people." src="./assets/banner-light.png" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark-v2.png">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light-v2.png">
+  <img alt="Big Freight Life. Work, redesigned. AI transformation, designed around people." src="./assets/banner-light-v2.png" width="100%">
 </picture>
 
 ## An AI transformation studio
