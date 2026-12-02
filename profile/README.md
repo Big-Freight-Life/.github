@@ -1,42 +1,50 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.png">
-  <img alt="Big Freight Life. Get your hours back. AI systems for small businesses, built in Dallas." src="./assets/banner-light.png" width="100%">
+  <img alt="Big Freight Life. Get your hours back. We redesign how work moves, with AI where it earns its place." src="./assets/banner-light.png" width="100%">
 </picture>
 
-**AI systems for small businesses.** Design-led, built on the tools you already use, and handed over working.
+## AI transformation, designed around people
 
-We take back-office work like invoices, new-hire onboarding, and paperwork off your team's plate so they can get their hours back.
+Big Freight Life is an AI transformation studio based in Dallas, Texas. We help small businesses and growing teams redesign how their work moves, then build the systems that carry it, with AI where it earns its place and people where judgment belongs.
 
-> *The AI is the lumber. We build the house.*
+Most AI projects start with a model and go looking for a problem. We start the other way around.
 
----
+### What we believe
 
-### What we do
+**A business is a connected system, not a pile of separate tasks.** Customers, jobs, paperwork and decisions all touch each other. Change one well and the rest gets easier. Change one badly and the problem just moves.
 
-| Service | What you get |
+**Start with the person, not the model.** Before anything is built, we sit with the people doing the work and map how it actually moves, including where it breaks.
+
+**Some work should stay human.** Not everything should be automated. Part of our job is deciding where AI helps, where a person should check, and where AI should stay out entirely.
+
+**Transformation should outlast us.** The goal is a team that can run, change and grow its own systems without depending on us.
+
+### What we design
+
+| | |
 | --- | --- |
-| **Setups** | One back-office job, built on your existing tools and handed over working. |
-| **AI Opportunity Audit** | Up to seven opportunities across your business, ranked, each with a clear recommendation: build, buy, redesign, or skip. |
-| **System Diagnostic** | One key process mapped end to end, showing where AI fits and where it shouldn't. |
-| **Care Plans** | Ongoing maintenance and changes after handover. |
-| **Team Training** | Teaching your people to use AI confidently in their own work. |
+| **How work moves** | The path work takes, from the first request to a trustworthy finish. |
+| **How decisions get made** | Who decides, on what evidence, and where human judgment belongs. |
+| **How AI takes part** | Where AI enters the work, what it's allowed to do, and when it hands back to a person. |
 
-### How we work
+### How transformation happens
 
-**Start with the person, not the model.** We look at how the work actually gets done before choosing how much AI it needs, whether that's assisted work, a designed workflow, or an agent. Some work should stay with people, and we'll tell you when.
+1. **Frame.** Understand the objective, the people, the work and how it fails.
+2. **Prototype.** Make the proposed system visible and test it on real data, against real scenarios, before anyone commits to it.
+3. **Operationalize.** Build what proved itself, add the oversight to keep it safe, and hand it to a team that knows how to run it.
 
-**Talk → Build → Hand over.** You pay for the outcome, not the speed.
+### Who we are
 
-### Products
+Big Freight Life is founder-led and builder-led: the person you meet is the person who designs and builds your system. That work draws on 30 years of designing how work moves, from early web design to telecommunications systems to enterprise experience design across financial services, healthcare and retail. AI work began in 2022, and we've been shipping our own products since.
 
-| Product | Platform | Status |
-| --- | --- | --- |
-| **Low Ox Life**: free access to Harvard's published oxalate food data for people managing their oxalate intake | iOS | Live on the App Store |
-| **StoryView**: screen recordings that come with transcripts, summaries, and step-by-step guides | macOS | Coming soon |
+### What we're building
 
-### Get in touch
+We practice on ourselves first. Our own products are where we test the methods we bring to clients.
 
-🌐 [bfl.design](https://bfl.design) · ✉️ [hello@bfl.design](mailto:hello@bfl.design) · 📅 [Book a call](https://bfl.design/back-office-check)
+- **Low Ox Life** (iOS): free access to Harvard's published oxalate food data for people managing their diet. Live on the App Store.
+- **StoryView** (macOS): screen recordings that come with transcripts, summaries and step-by-step guides. Coming soon.
 
-<sub>Based in Dallas, Texas.</sub>
+### Connect
+
+[bfl.design](https://bfl.design) &nbsp;|&nbsp; [How we build](https://bfl.design/how-we-build) &nbsp;|&nbsp; [AI ethics](https://bfl.design/ai-ethics) &nbsp;|&nbsp; [hello@bfl.design](mailto:hello@bfl.design)
