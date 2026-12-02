@@ -1,0 +1,38 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600&family=DM+Sans:wght@400;500&display=block" rel="stylesheet">
+<style>
+:root{--sky:#0a0f2e;--text:#fff;--muted:rgba(236,240,252,.86)}
+body.day{--sky:#3b78cc;--muted:rgba(255,255,255,.92)}
+*{margin:0;box-sizing:border-box}
+body{width:1280px;height:740px;overflow:hidden;background:var(--sky)}
+.frame{position:relative;width:1280px;height:740px;overflow:hidden}
+canvas{position:absolute;inset:0;width:1280px;height:740px;image-rendering:pixelated}
+.copy{position:absolute;left:0;right:0;top:44px;text-align:center;color:var(--text)}
+.brand{display:inline-flex;align-items:center;gap:10px;font:500 18px/1 "DM Sans",sans-serif;margin-bottom:16px}
+.brand svg{width:26px;height:26px}
+h1{font:600 76px/1 Outfit,sans-serif;letter-spacing:-.04em}
+p{margin-top:14px;font:400 20px/1.3 "DM Sans",sans-serif;color:var(--muted)}
+body.day h1, body.day p, body.day .brand{text-shadow:0 1px 0 rgba(20,50,110,.25)}
+</style></head>
+<body><div class="frame"><canvas id="c"></canvas>
+<div class="copy">
+ <div class="brand"><svg viewBox="0 0 512 512"><path fill="currentColor" fill-rule="evenodd" d="M 52,48 L 240,48 A 12,12 0 0 1 252,60 L 252,116 A 12,12 0 0 0 264,128 L 460,128 A 12,12 0 0 1 472,140 L 472,452 A 12,12 0 0 1 460,464 L 52,464 A 12,12 0 0 1 40,452 L 40,60 A 12,12 0 0 1 52,48 Z M 192,220 L 320,220 A 60,60 0 0 1 320,340 L 192,340 A 60,60 0 0 1 192,220 Z M 192,248 L 320,248 A 32,32 0 0 1 320,312 L 192,312 A 32,32 0 0 1 192,248 Z"/></svg>Big Freight Life</div>
+ <h1>Work, redesigned.</h1>
+ <p>AI transformation, designed around people.</p>
+</div></div>
+<script src="dallas.js"></script>
+<script>
+const state = new URLSearchParams(location.search).get('state') || 'night';
+if (state==='day') document.body.classList.add('day');
+const EXT = 70, CROP = 300; // logical px: sky added on top, scene rows kept
+const scene = document.createElement('canvas'); paintDallas(scene, state);
+const skyTop = scene.getContext('2d').getImageData(320, 0, 1, 1).data; // scene's own top sky stop
+const c = document.getElementById('c'); c.width = 640; c.height = EXT + CROP;
+const x = c.getContext('2d'); x.imageSmoothingEnabled = false;
+x.fillStyle = `rgb(${skyTop[0]},${skyTop[1]},${skyTop[2]})`; x.fillRect(0, 0, 640, EXT);
+if (state === 'night') { // sparse pixel stars in the added sky, seeded
+  let s = 7; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  for (let i = 0; i < 46; i++) { x.fillStyle = `rgba(225,232,255,${.35 + r() * .5})`; x.fillRect(Math.floor(r()*640), Math.floor(r()*EXT), 1, 1); }
+}
+x.drawImage(scene, 0, 0, 640, CROP, 0, EXT, 640, CROP);
+</script></body></html>
