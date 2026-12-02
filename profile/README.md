@@ -1,4 +1,8 @@
-# Big Freight Life
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.png">
+  <img alt="Big Freight Life. Get your hours back. AI systems for small businesses, built in Dallas." src="./assets/banner-light.png" width="100%">
+</picture>
 
 **AI systems for small businesses.** Design-led, built on the tools you already use, and handed over working.
 
