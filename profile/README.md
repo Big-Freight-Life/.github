@@ -22,11 +22,9 @@ Most AI projects start with a model and go looking for a problem. We start the o
 
 ### What we design
 
-| | |
-| --- | --- |
-| **How work moves** | The path work takes, from the first request to a trustworthy finish. |
-| **How decisions get made** | Who decides, on what evidence, and where human judgment belongs. |
-| **How AI takes part** | Where AI enters the work, what it's allowed to do, and when it hands back to a person. |
+- **How work moves:** the path work takes, from the first request to a trustworthy finish.
+- **How decisions get made:** who decides, on what evidence, and where human judgment belongs.
+- **How AI takes part:** where AI enters the work, what it's allowed to do, and when it hands back to a person.
 
 ### How transformation happens
 
